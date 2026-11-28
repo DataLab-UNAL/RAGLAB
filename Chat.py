@@ -45,7 +45,7 @@ while True:
         try:
             # Si es un AIMessage (objeto de mensaje)
             print(f"🤖 Bot: {response.content.strip()}\n")
-            Memo = Memo + user_input + response.content.strip()
+            #Memo = Memo + user_input + response.content.strip()
             time.sleep(2)
         except AttributeError:
             # Si es un dict o lista de mensajes (caso nuevo en langchain_openai)
