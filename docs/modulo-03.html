@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>RAG-LAB | Módulo 3: RAG</title>
-    <meta name="description" content="Presentación RAGsUNAL del módulo 3 de RAG-LAB, disponible para consultar en el navegador." />
+    <meta name="description" content="Presentaciones RAGsUNAL y MultiRAG del módulo 3 de RAG-LAB, disponibles para consultar en el navegador." />
     <link rel="icon" href="data:," />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,6 +16,12 @@
       .presentation-heading .eyebrow { margin: 0 0 8px; color: var(--accent-deep); font-size: .82rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
       .presentation-heading h1 { margin: 0 0 10px; font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.08; }
       .presentation-heading p { margin: 0; color: var(--muted); }
+      .presentation-jump-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+      .presentation-jump-links a { padding: 9px 15px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255, 255, 255, .72); font-size: .9rem; font-weight: 600; text-decoration: none; }
+      .presentation-part { scroll-margin-top: 24px; margin-top: 34px; }
+      .presentation-part-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 18px; margin-bottom: 12px; }
+      .presentation-part-heading h2 { margin: 0; font-size: clamp(1.35rem, 3vw, 1.8rem); }
+      .presentation-part-heading p { margin: 0; color: var(--muted); font-size: .9rem; }
       .pdf-frame { display: block; width: 100%; height: max(68svh, 560px); border: 1px solid rgba(29, 35, 48, .18); border-radius: 14px; background: #fff; box-shadow: var(--shadow); }
       .pdf-fallback { margin: 14px 0 0; color: var(--muted); font-size: .95rem; }
       .pdf-fallback a { font-weight: 600; }
@@ -42,12 +48,32 @@
       <div class="presentation-heading">
         <p class="eyebrow">Módulo 3</p>
         <h1>RAG</h1>
-        <p>Consulta la presentación sobre RAG directamente aquí. Puedes navegar sus páginas con los controles del visor.</p>
+        <p>Consulta las presentaciones sobre RAG directamente aquí. Puedes navegar sus páginas con los controles de cada visor.</p>
+        <nav class="presentation-jump-links" aria-label="Presentaciones del módulo">
+          <a href="#ragsunal">RAGsUNAL</a>
+          <a href="#multirag">MultiRAG</a>
+        </nav>
       </div>
-      <iframe class="pdf-frame" src="./presentaciones/RAGsUNAL.pdf" title="Presentación RAGsUNAL, módulo 3" type="application/pdf">
-        Tu navegador no puede mostrar el PDF integrado. <a href="./presentaciones/RAGsUNAL.pdf" target="_blank" rel="noopener noreferrer">Abrir la presentación RAGsUNAL</a>.
-      </iframe>
-      <p class="pdf-fallback">¿No aparece el visor? <a href="./presentaciones/RAGsUNAL.pdf" target="_blank" rel="noopener noreferrer">Abrir la presentación en una pestaña nueva</a>.</p>
+      <section class="presentation-part" id="ragsunal" aria-labelledby="ragsunal-title">
+        <div class="presentation-part-heading">
+          <h2 id="ragsunal-title">RAGsUNAL</h2>
+          <p>Introducción a RAG</p>
+        </div>
+        <iframe class="pdf-frame" src="./presentaciones/RAGsUNAL.pdf" title="Presentación RAGsUNAL, módulo 3" type="application/pdf">
+          Tu navegador no puede mostrar el PDF integrado. <a href="./presentaciones/RAGsUNAL.pdf" target="_blank" rel="noopener noreferrer">Abrir la presentación RAGsUNAL</a>.
+        </iframe>
+        <p class="pdf-fallback">¿No aparece el visor? <a href="./presentaciones/RAGsUNAL.pdf" target="_blank" rel="noopener noreferrer">Abrir RAGsUNAL en una pestaña nueva</a>.</p>
+      </section>
+      <section class="presentation-part" id="multirag" aria-labelledby="multirag-title">
+        <div class="presentation-part-heading">
+          <h2 id="multirag-title">MultiRAG</h2>
+          <p>Presentación complementaria del módulo</p>
+        </div>
+        <iframe class="pdf-frame" src="./presentaciones/MultiRAG.pdf" title="Presentación MultiRAG, módulo 3" type="application/pdf">
+          Tu navegador no puede mostrar el PDF integrado. <a href="./presentaciones/MultiRAG.pdf" target="_blank" rel="noopener noreferrer">Abrir la presentación MultiRAG</a>.
+        </iframe>
+        <p class="pdf-fallback">¿No aparece el visor? <a href="./presentaciones/MultiRAG.pdf" target="_blank" rel="noopener noreferrer">Abrir MultiRAG en una pestaña nueva</a>.</p>
+      </section>
     </main>
 
     <footer class="course-footer">
