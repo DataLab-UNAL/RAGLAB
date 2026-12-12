@@ -9,7 +9,7 @@ Repositorio de materiales para aprender a crear asistentes inteligentes y sistem
 - [Material de apoyo del módulo 1](modulo-01/README.md) y [ejercicios de Python](modulo-01/ejercicios/).
 - [Sesión complementaria: IA responsable en RAG y agentes](docs/modulo-etica.html), con su [guía de actividades y laboratorios](modulo-etica/README.md).
 - [Módulo 2: Prompting Engineering e Interfaz RAG-LAB](docs/modulo-02.html): presentaciones disponibles para lectura en el navegador.
-- [Módulo 3: RAG](docs/modulo-03.html): presentaciones RAGsUNAL y MultiRAG disponibles para lectura en el navegador.
+- [Módulo 3: RAG](docs/modulo-03.html): presentaciones RAGsUNAL, MultiRAG e Interfaz MULTI RAG disponibles para lectura en el navegador.
 - [Entorno Conda del curso](RAGLAB.yml).
 
 ## Ruta de aprendizaje
